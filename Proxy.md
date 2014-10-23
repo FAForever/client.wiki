@@ -15,3 +15,5 @@ proxy, the lobby must have latency measurement code to select the best possible 
 
 4) STUN support is not required, because the current faf infrastructure already provides STUN-equivalent
 functionality.
+
+5) building a good proxy with iptables doesnt work, because rules are searched linearly. a normal process will be more efficient with btrees.
