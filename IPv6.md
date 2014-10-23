@@ -34,9 +34,9 @@ the connectivity between the peers and send the proper ConnectToPeer message (th
 ConnectToPeer message for only 1 protocol)
 
 LOBBY changes: the lobby will use the mechanism used for p2preconnect to speak whatever protocol necessary
-to the third party peer and communicate with FA.exe via IPv4 on localhost:<local_port>.
+to the third party peer and communicate with FA.exe via IPv4 on localhost:port.
 That means that the lobby will intercept the ConnectToPeer message, connect via UDP to the address
-therein and send a ConnectToPeer:localhost:<local_port> to FA.exe. After which it will forward
+therein and send a ConnectToPeer:localhost:port to FA.exe. After which it will forward
 between the localhost endpoint and the public endpoint of the peer.
 
 ***
