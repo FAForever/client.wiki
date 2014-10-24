@@ -15,3 +15,10 @@
 
 4) when a packet arrives from peerA(IP:port) or peerB(IP:port) the proxy will find a mapping to
    the other peer and will send the packet to the associated port without altering it.
+
+5) teardown of all mapping is by timeout. ca. 3 minutes. Since any peer could be starting another game
+   and send a fresh UUID triplet to the server and by chance or firewall oddity use the same source
+   IP:port, there should also be a mechanism by which a peer can invalidate a certain UUID and thus
+   tear down a mapping manually. The proxy would have a second well known port for these messages.
+   This will only be necessary if the peer's NAT has a mapping timeout <3 minutes and additionally
+   by chance or oddity reuses the same port for the new connection.
