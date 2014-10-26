@@ -22,3 +22,5 @@
    tear down a mapping manually. The proxy would have a second well known port for these messages.
    This will only be necessary if the peer's NAT has a mapping timeout <3 minutes and additionally
    by chance or oddity reuses the same port for the new connection.
+
+bumping https://github.com/FAForever/fa/wiki/Build-a-star-topology-game-protocol to say that a small amount of info published about the framing vs. game udp packets enables a tcp central server model that could eliminate desync and decimate the packet costs on the amsterdam server.
