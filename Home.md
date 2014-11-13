@@ -5,3 +5,5 @@
 [Better Proxy](Proxy2.0)
 
 [P2PReconnect](P2PReconnect)
+
+[Better Compression](Compression)
