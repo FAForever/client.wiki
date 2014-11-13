@@ -26,3 +26,31 @@ command 4 and 5 are seen on the wire.
 
 encapsulation header savings: 6 + 31 + 4*8 + 16 bits == 85 bits of 120 bits (70%)
 assuming 8 * (20 + 8) bits for IP4+UDP, total savings: 85 bits of 344 (25%)
+
+# Command stream
+
+the command stream (for when encapsulation.type == 4) consist of a sequence
+of command packets with this structure:
+
+length | description
+-------|--------------
+1      | command code
+2      | length
+N      | contents
+
+Known command codes
+
+code   | length | argument           |description
+-------|--------|--------------------|---------------------------------
+0      | 4      | simtick increment  |sender target simtick += argument
+0x32   | 5      | playerid,simtick   |sender acknowledges simtick for playerid
+0x33   | 4      | simtick            |? (simtick that was executed?)
+0x34   | 4      | simtick            |? (simtick that is is closed and ready to be executed?)
+0xc    | var    | ?                  |? (sim command?)
+0x16   | var    | ?                  |? (lua command? e.g.: give resources, chat)
+0x3    | 20     | hash,simtick       |desync detection hash
+
+many more command codes that are still unknown.
+
+The deflate compression appears to achieve a ca. 50% compression ratio, albeit
+for a case where not many commands were given to the simulation.
