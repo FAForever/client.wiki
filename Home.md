@@ -7,3 +7,5 @@
 [P2PReconnect](P2PReconnect)
 
 [Better Compression](Compression)
+
+[Desync Fix](Desyncs)
