@@ -54,3 +54,5 @@ many more command codes that are still unknown.
 
 The deflate compression appears to achieve a ca. 50% compression ratio, albeit
 for a case where not many commands were given to the simulation.
+
+example packet dump (3 player game): https://github.com/faf5678/stuff/blob/master/packet_dump
