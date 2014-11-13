@@ -63,3 +63,6 @@ simulator updates).
 It may be necessary to echo more: Pause/Unpause events, Chat commands.
 Hopefully these can all be handled as above: by simply taking local FA.exe
 as reference.
+Experiments show that chat messages are repeated for reasons unknown.
+The messages are not identical. But the simtick in which they are issued
+is not the same either.
