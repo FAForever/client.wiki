@@ -1,4 +1,4 @@
-# Encapsulation header
+# Encapsulation header (urgency=low)
 
 length | description
 -------|------------------
@@ -27,7 +27,7 @@ command 4 and 5 are seen on the wire.
 encapsulation header savings: 6 + 31 + 4*8 + 16 bits == 85 bits of 120 bits (70%)
 assuming 8 * (20 + 8) bits for IP4+UDP, total savings: 85 bits of 344 (25%)
 
-# Command stream
+# Command stream (urgency=low)
 
 the command stream (for when encapsulation.type == 4) consist of a sequence
 of command packets with this structure:
@@ -121,3 +121,18 @@ and for C32: 5 or 9 bits instead of 40
 
 for the majority of command packets the compression is expected to be closer to
 10-20% instead of 50% for deflate.
+
+# With proxy (urgency=normal)
+
+Since most restricting link is assumed to be the uplink of a few peers and the fact that
+FA.exe sends identical data to all peers, the most urgent improvement would be in the
+form of a proxy that can read a command packet once and send out many copies to all peers.
+the back route would still go to the originating peer directly since it can be expected
+that the downlink is not so heavily limited as the uplink. In this case the originating
+peer has to initiate lost packet retransmissions, but it can instruct the proxy to
+do the retransmission (meaning that the proxy will have to keep the packets around for
+a little while). Note that the originating peer still has to send all seq/ack numbers
+for all peers to the proxy, since the proxy has no knowledge of returned packets.
+Alternatively the proxy could also participate in the back route, the penalty there
+being added latency and added traffic for the proxy, the benefit there is that it could
+manage all sequence numbers for itself.
