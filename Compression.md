@@ -56,3 +56,68 @@ The deflate compression appears to achieve a ca. 50% compression ratio, albeit
 for a case where not many commands were given to the simulation.
 
 example packet dump (3 player game): https://github.com/faf5678/stuff/blob/master/packet_dump
+
+it can be seen in the example dump that the majority of the communication consists
+of commands: 0,32,33,34.
+
+Proposed new command packet structure:
+
+code(4bit) + variable length content
+
+code    | description
+--------|------------
+0	| ADV
+1	| C33
+2	| C34
+3	| ACK8-24
+4	| ACK0
+5	| ACK1
+6	| ACK2
+7	| ACK3
+8	| ACK4
+9	| ACK5
+10	| ACK6
+11	| ACK7
+12	| reserved
+13	| normal command packet follows
+14	| select sources/destinations
+15	| reserved
+
+```
+ADV +1bit [+7bit]
+	1:  ADV 1
+	0:  +7bit ADV 0-127
+C33 +1bit [+3bit]
+	1:  previous C33 + 1
+	0:  +3bit previous C33 +2-9
+C34 +1bit [+3bit]
+	1:  previous C34 + 1
+	0:  +3bit previous C33 +2-9
+ACK0-ACK8 +1bit [+3bit]
+	1:	previous ACKn + 1
+	0:	+3bit previous ACKn +2-9
+ACK8-24 +4bit +1bit [+3bit]
+	4bit: playerid 8-24
+	variable length
+		1: previous ACKn + 1
+		0: +3bit previous ACKn +2-9
+normal command packet:
+        1 byte type, 2 byte length, var content as before
+        deflate compression as before
+(TBD) select destinations: variable length
+	1: all
+	0: +N bits bitfield of destinations
+(TBD) select sources: variable length
+	+N bits bitfield of sources
+```
+
+justification: since any encapsulation packet can rely on the fact that any previous
+packets are received before it is being evaluated (with the help of command seq/ack),
+one can without complications reference any previous command package. Since simtick
+counters are basically always incremented by one, a relative encoding is much better.
+
+the expected gains are for ADV, C33 and C34: 5 bits instead of 35 bits
+and for C32: 5 or 9 bits instead of 40
+
+for the majority of command packets the compression is expected to be closer to
+10-20% instead of 50% for deflate.
