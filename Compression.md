@@ -135,4 +135,21 @@ a little while). Note that the originating peer still has to send all seq/ack nu
 for all peers to the proxy, since the proxy has no knowledge of returned packets.
 Alternatively the proxy could also participate in the back route, the penalty there
 being added latency and added traffic for the proxy, the benefit there is that it could
-manage all sequence numbers for itself.
+manage all sequence numbers for itself. Another significant advantage would be that
+incoming packets from several peers could be coalesced, since they can be expected to
+also send the same command packets in close temporal proximity (see next paragraph).
+
+# "Centralized p2p" (urgency=low)
+
+all traffic goes through proxies. The amount of traffic for each peer is expected to
+be constant over the amount of players in the game, as opposed to growing linearly
+with the number of players. The total amount of traffic is expected to grow linearly
+with number of players as opposed to quadratically. 
+
+Penalty: added latency, added proxy traffic
+
+Benefits: less total traffic, basically constant traffic per peer
+
+Since the real issue seems to be uplink bandwidth, there is little necessity
+for this at the moment. It is equivalent to the "With proxy" paragraph above where
+the proxy is part of the back route.
