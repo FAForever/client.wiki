@@ -116,8 +116,8 @@ packets are received before it is being evaluated (with the help of command seq/
 one can without complications reference any previous command package. Since simtick
 counters are basically always incremented by one, a relative encoding is much better.
 
-the expected gains are for ADV, C33 and C34: 5 bits instead of 35 bits
-and for C32: 5 or 9 bits instead of 40
+the expected gains are for ADV, C33 and C34: 5 bits instead of 56 bits
+and for C32: 5 or 9 bits instead of 64
 
 for the majority of command packets the compression is expected to be closer to
 10-20% instead of 50% for deflate.
