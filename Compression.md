@@ -84,15 +84,15 @@ code    | description
 15	| reserved
 
 ```
-ADV +1bit [+7bit]
-	1:  ADV 1
-	0:  +7bit ADV 0-127
+ADV +1bit [+3bit]
+	1:  ADV 1 + ACK(our_id, 1)
+	0:  +3bit ADV 1-8
 C33 +1bit [+3bit]
 	1:  previous C33 + 1
 	0:  +3bit previous C33 +2-9
 C34 +1bit [+3bit]
-	1:  previous C34 + 1
-	0:  +3bit previous C33 +2-9
+	1:  previous C34 + 1, C33 = C34
+	0:  +3bit previous C33 +1-8
 ACK0-ACK8 +1bit [+3bit]
 	1:	previous ACKn + 1
 	0:	+3bit previous ACKn +2-9
