@@ -153,3 +153,15 @@ Benefits: less total traffic, basically constant traffic per peer
 Since the real issue seems to be uplink bandwidth, there is little necessity
 for this at the moment. It is equivalent to the "With proxy" paragraph above where
 the proxy is part of the back route.
+
+# Coalesced P2P
+
+One peer with limited bandwidth could use another peer as proxy for all traffic.
+This setup doesnt cause any central proxy traffic, and since the peer that acts
+as proxy already exchanges packets with the remaining peers, large gains in compression
+can be achieved. Proxied command packets can piggyback on a IP+UDP header that
+is sent anyway by the peer acting as proxy to the remaining peers and the data
+portion can be compressed more when multiple peer's messages are coalesced.
+That is the proxy peer will have way less than 100% overhead due to being a proxy
+for one additional peer. This scheme can be used in an uplink-only or uplink+backroute
+style.
