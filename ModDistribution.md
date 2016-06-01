@@ -1,0 +1,42 @@
+# FAForever mod distribution
+## Goals
+* establish a unified architecture to distribute mods (frontend mods and game mods)
+* offer mod authors flexible ways of contributing
+* implement an efficient update mechanism 
+* keep mods working when required mods get updated (version control, keep the old versions)
+* replace the legacy update server
+
+## Overall architecture
+![Architecture diagram](https://files.slack.com/files-pri/T02T320UA-F1DEUNBB4/pasted_image_at_2016_06_02_00_41.png)
+* git is used as update mechanism
+* mods are physically stored on any git server
+* each version must be available as git tag
+* mod metadata and additional information are stored in faf-db
+* the client request the mod list via FAF API
+* upload of maps is possible via client or web site (not decided yet)
+
+## Use Cases
+### Player
+* Upon start of the FAF client it requests the list of available mods from FAF API
+* When a mod is chosen, it is cloned or updated via git in background
+* When a chosen mod is hosted outside FAF-servers, the player must confirm, that he wants to use it anyway.
+Note: unavailable mods cannot be selected directly, but still be use as a required mod of another mod
+
+### Developer
+* Developers can register a mod using client|website
+ * All possible metadata is extracted from mod_info.lua
+ * Additional required metadata must be added manually
+* A mod can be
+1. Uploaded via zip file (and then be moved automatically into a corresponding git repository),
+2. Stored on the official FAF-git repository or
+3. stored on a 3rd-party git repository
+
+
+## Restrictions
+### Access control
+* every user has a flag whether he is allowed to add maps to the vault
+* super users have the ability to mark mods as malicious, so the won't be offered to clients
+
+### Origin of the mods
+* official and/or popular mod get blacklisted, so that no new mods can be added with this name
+* mods outside of FAF control (= hosted on 3rd-party servers) will require the user to pro-actively permit this mod to be used
