@@ -1,3 +1,5 @@
+[Mod distribution proposal / getting rid of legacy updater](ModDistribution)
+
 [IPv6 proposal](IPv6)
 
 [Proxy proposal](Proxy)
