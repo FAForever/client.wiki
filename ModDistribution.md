@@ -42,4 +42,4 @@ Note: unavailable mods cannot be selected directly, but still be use as a requir
 * mods outside of FAF control (= hosted on 3rd-party servers) will require the user to pro-actively permit this mod to be used
 
 ## Dependencies
-To install `pygit2`, the correct version of `libgit` is required. Further installation instructions are available [here](http://www.pygit2.org/install.html#libgit2-within-a-virtual-environment)
+To install `pygit2`, the correct version of `libgit` is required. Further installation instructions are available [here](http://www.pygit2.org/install.html#libgit2-within-a-virtual-environment) (note: you need to adopt this to install the latest libgit-version).
