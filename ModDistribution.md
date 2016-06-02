@@ -7,7 +7,7 @@
 * replace the legacy update server
 
 ## Overall architecture
-![Architecture diagram](https://files.slack.com/files-pri/T02T320UA-F1DEUNBB4/pasted_image_at_2016_06_02_00_41.png)
+![Architecture diagram](https://ibin.co/2jDRz8ASf7xK.png)
 * git is used as update mechanism
 * mods are physically stored on any git server
 * each version must be available as git tag
