@@ -27,9 +27,9 @@ Note: unavailable mods cannot be selected directly, but still be use as a requir
  * All possible metadata is extracted from mod_info.lua
  * Additional required metadata must be added manually
 * A mod can be
-1. Uploaded via zip file (and then be moved automatically into a corresponding git repository),
-2. Stored on the official FAF-git repository or
-3. stored on a 3rd-party git repository
+ * Uploaded via zip file (and then be moved automatically into a corresponding git repository),
+ * Stored on the official FAF-git repository or
+ * stored on a 3rd-party git repository
 
 
 ## Restrictions
