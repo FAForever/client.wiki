@@ -15,6 +15,36 @@
 * the client request the mod list via FAF API
 * upload of maps is possible via client or web site (not decided yet)
 
+### Views
+
+#### All mods
+* lists all mods which are
+ * marked active
+ * not marked malicious
+* offers an 'about mod' link for each entry
+* offers an 'upload mod' link
+
+#### My mods
+* lists all mods, where the current user is listed in responsible
+* offers an 'about mod' link for each entry
+* offers an 'edit mod' link for each entry
+* offers an 'upload mod' link
+
+#### Upload mod
+* form which contains all relevant info fields (those not in mod_info.lua)
+* ensure either a git link + tag or a zip-file upload
+
+#### Edit mod
+* edit form which contains all relevant info fields (those not in mod_info.lua)
+* checkbox to deactivate mode (due to never version)
+* offers an 'add new version' link (leads to upload mod)
+
+#### About mod
+* form which contains all relevant info fields (includig mod_info.lua)
+* link to upvote this mod
+* link to report this mod
+* input box to comment the mod
+
 ## Use Cases
 ### Player
 * Upon start of the FAF client it requests the list of available mods from FAF API
