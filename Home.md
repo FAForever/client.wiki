@@ -1,10 +1,10 @@
-=Development Docs=
+##Development Docs
 
 [Testing Matrix](Testing-Matrix)
 
 [How to Deploy](Howto-Deploy)
 
-=Ideas / Concepts / Future Plans=
+##Ideas / Concepts / Future Plans
 
 [Mod distribution proposal / getting rid of legacy updater](ModDistribution)
 
