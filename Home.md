@@ -1,6 +1,8 @@
 =Development Docs=
 
-[Testing Matrix](TestingMatrix)
+[Testing Matrix](Testing-Matrix)
+
+[How to Deploy](Howto-Deploy)
 
 =Ideas / Concepts / Future Plans=
 
