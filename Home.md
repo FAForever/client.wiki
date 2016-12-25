@@ -1,3 +1,9 @@
+=Development Docs=
+
+[Testing Matrix](TestingMatrix)
+
+=Ideas / Concepts / Future Plans=
+
 [Mod distribution proposal / getting rid of legacy updater](ModDistribution)
 
 [IPv6 proposal](IPv6)
