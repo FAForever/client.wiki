@@ -27,4 +27,4 @@ All released versions get a `release/<version>` (e.g. release/0.12.0) branch and
 2. Make sure Release on Github is **not** marked a pre-release
 3. Upload Release to server and update version table in db
 
-Releases are synched to website every 15 minutes, version table is synched to auto-updater on every full hour.
+Releases are synched to website every 15 minutes, version table is synched to auto-updater on every full hour, so it's ideal to do this just before the full hour.
