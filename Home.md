@@ -2,7 +2,7 @@
 
 [Testing Matrix](Testing-Matrix)
 
-[Preparing a release](Howto-Prepare)
+[Preparing a release](How-to-prepare-a-(test)-release)
 
 [How to Deploy](Howto-Deploy)
 
