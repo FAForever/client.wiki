@@ -2,6 +2,8 @@
 
 [Testing Matrix](Testing-Matrix)
 
+[Preparing a release](Howto-Prepare)
+
 [How to Deploy](Howto-Deploy)
 
 ##Ideas / Concepts / Future Plans
