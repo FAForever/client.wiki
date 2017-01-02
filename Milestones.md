@@ -2,7 +2,7 @@
 
 * `Pipe-Dreams`: Features/fixes that are desirable to implement at some point in the future
 * `Next`: Features/fixes that are very desirable or must-have but are not appropriate for the next release
-* `<Major>.<Minor>`: Changes slotted for a specific point release
+* `<Major>.<Minor>`: Changes slotted for a specific point release. Only one or two of these should be open at any time.
 
 Specific Milestones may be created if a feature needs to be tracked in several issues. These milestones are equivalent to `Pipe-Dreams`.
 
