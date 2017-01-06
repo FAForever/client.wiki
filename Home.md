@@ -2,7 +2,7 @@
 
 ### Dev Environment
 
-[Windows with Conda](Env-Windows-Conda)
+[Windows with Conda](Windows-Dev-Environment-with-Miniconda)
 
 ### Maintenance
 
