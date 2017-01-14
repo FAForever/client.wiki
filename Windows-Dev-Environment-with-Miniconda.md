@@ -18,15 +18,19 @@ Here's how to set up a dev environment for the client using Miniconda:
 Do this in a git terminal (with bash):
 
 * Clone faftools
-* Activate fafclient env: `source ~/Miniconda2/envs/fafclient/Scripts/activate fafclient`
+* Activate fafclient env: `source ~/Miniconda2/envs/fafclient/Scripts/activate fafclient` (or maybe `source /c/Users/Luke/Miniconda2/Scripts/activate fafclient`, Miniconda is screwy)
 * Install some deps:
 
+```
     pip install pillow==3.4.1 
     pip install marshmallow
+```
 
 * Now install faftools:
 
+```
     python setup.py install
+```
 
 ## client
 
