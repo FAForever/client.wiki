@@ -40,19 +40,10 @@ Also in git terminal and in env, of course:
 * Install deps:
 
 ```
-enum34
-ipaddress
-pathlib
-py
-pycparser==2.10
-pytest
-pytest-cov
-pytest-mock
-pytest-qt
-python-dateutil==2.2
-requests
-trueskill
+pip install enum34 ipaddress pathlib py pycparser==2.10 pytest pytest-cov pytest-mock pytest-qt python-dateutil==2.2 requests trueskill
 ```
+
+
 
 Now you should be able to run the client:
 
