@@ -6,4 +6,4 @@ Consumers of the client that need to be take care of for this:
 
 * Themes
 
-Themes will break every time there is a change to a `.ui` file or a major CSS change.
+Depending on the specific theme, themes may break every time there is a change to a `.ui`, `.qhtml` file or a major CSS change.
