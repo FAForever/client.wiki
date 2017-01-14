@@ -10,6 +10,8 @@
 
 [Testing Matrix](Testing-Matrix)
 
+[Versioning](Versioning)
+
 [Preparing a release](How-to-prepare-a-(test)-release)
 
 [How to Deploy](Howto-Deploy)
