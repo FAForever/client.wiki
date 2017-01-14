@@ -7,8 +7,9 @@ Here's how to set up a dev environment for the client using Miniconda:
 * Set up conda-env with pyqt and pywin32:
 
     conda create -n fafclient pyqt=4.11.4 pywin32
+    activate fafclient
 
-* Install lupa from https://ci.appveyor.com/project/duk3luk3/lupa (TODO: Fix this to make proper releases) - make sure to install it **into the env**
+* Install lupa from https://ci.appveyor.com/project/duk3luk3/lupa (TODO: Fix this to make proper releases) - make sure to install it **into the env** (With the MSI, select "Python from another location" and install it to e.g. `C:\Users\Luke\Miniconda2\envs\fafclient`)
 
 ## faftools
 
