@@ -11,14 +11,13 @@ Here's how to set up a dev environment for the client using Miniconda:
     activate fafclient
 ```
 
-* Install lupa from https://ci.appveyor.com/project/duk3luk3/lupa (TODO: Fix this to make proper releases) - make sure to install it **into the env** (With the MSI, select "Python from another location" and install it to e.g. `C:\Users\Luke\Miniconda2\envs\fafclient`)
-
 ## faftools
 
 Do this in a git terminal (with bash):
 
 * Clone faftools
 * Activate fafclient env: `source ~/Miniconda2/envs/fafclient/Scripts/activate fafclient` (or maybe `source /c/Users/Luke/Miniconda2/Scripts/activate fafclient`, Miniconda is screwy)
+* Install lupa and bsdiff4 from https://github.com/FAForever/python-wheels/releases
 * Install some deps:
 
 ```
