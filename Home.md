@@ -4,6 +4,8 @@
 
 [Windows with Conda](Windows-Dev-Environment-with-Miniconda)
 
+[Testserver Tips and Tricks](Testerver-Usage)
+
 ### Maintenance
 
 [Milestones](Milestones)
