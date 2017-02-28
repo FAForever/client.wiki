@@ -18,6 +18,10 @@
 
 [How to Deploy](Howto-Deploy)
 
+### Development
+
+[Quirks and workarounds](Quirks-and-workarounds)
+
 ##Ideas / Concepts / Future Plans
 
 [Mod distribution proposal / getting rid of legacy updater](ModDistribution)
