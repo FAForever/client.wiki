@@ -22,7 +22,7 @@
 
 [Quirks and workarounds](Quirks-and-workarounds)
 
-##Ideas / Concepts / Future Plans
+### Ideas / Concepts / Future Plans
 
 [Mod distribution proposal / getting rid of legacy updater](ModDistribution)
 
