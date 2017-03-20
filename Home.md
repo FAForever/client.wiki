@@ -22,6 +22,8 @@
 
 [Quirks and workarounds](Quirks-and-workarounds)
 
+[How not to break themes](How-not-to-break-themes)
+
 ### Ideas / Concepts / Future Plans
 
 [Mod distribution proposal / getting rid of legacy updater](ModDistribution)
