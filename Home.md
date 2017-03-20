@@ -22,7 +22,7 @@
 
 [Quirks and workarounds](Quirks-and-workarounds)
 
-[How not to break themes](How-not-to-break-themes)
+[How to not break themes](How-to-not-break-themes)
 
 ### Ideas / Concepts / Future Plans
 
