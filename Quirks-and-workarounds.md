@@ -1,5 +1,9 @@
 ### PyQt promoted widgets and py2exe
 
-If you create a widget subclass that you promote to in an .ui file, make sure the subclass is imported somewhere. Py2exe appears to get rid of classes / modules that are not used anywhere, and that causes the Windows executable to fail to find them. You **might** need to mark the promoted class' include file as global in QtDesigner, too.
+Avoid promoting widgets - this breaks themes.
 
-As an example, see the ChatLineEdit class (as of 0.12.2).
+If you absolutely promote a widget, make sure the subclass is imported somewhere. Py2exe appears to get rid of classes / modules that are not used anywhere, and that causes the Windows executable to fail to find them. You **might** need to mark the promoted class' include file as global in QtDesigner, too.
+
+### ui files
+
+All .ui files use (or should use) one-space indents. Make sure whatever layout editor you use respects that, so you don't have to fix up commits caused by differing opinions on indents.
