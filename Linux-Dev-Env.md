@@ -2,7 +2,7 @@ Here: Notes about installing the client from source on linux
 
 ## Arch Linux
 
-For the python2.7/pyqt4-based client, [python2-pyqt4-4.12-3](https://archive.archlinux.org/packages/p/python2-pyqt4/python2-pyqt4-4.12-3-x86_64.pkg.tar.xz) and `qtwebkit` is needed:
+For the python2.7/pyqt4-based client, [python2-pyqt4-4.12-3](https://archive.archlinux.org/packages/p/python2-pyqt4/python2-pyqt4-4.12-3-x86_64.pkg.tar.xz) and `qtwebkit` is needed (qtwebkit 4 has been discontinued in arch linux for very good reasons, but we haven't managed to migrate to qt5 yet):
 
     sudo pacman -U 'https://archive.archlinux.org/packages/p/python2-pyqt4/python2-pyqt4-4.12-3-x86_64.pkg.tar.xz'
     sudo pacman -U 'https://archive.archlinux.org/packages/q/qtwebkit/qtwebkit-2.3.4-4-x86_64.pkg.tar.xz'
