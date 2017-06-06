@@ -1,6 +1,8 @@
-##Development Docs
+## Development Docs
 
 ### Dev Environment
+
+[Linux](Linux-Dev-Env)
 
 [Windows with Conda](Windows-Dev-Environment-with-Miniconda)
 
