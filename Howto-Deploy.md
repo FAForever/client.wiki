@@ -2,14 +2,14 @@
 
 ### Version scheme
 
-"Semver", although we don't care about API compatibility: Major.Minor.Revision. Feature releases increment Minor, Patches increment Revision. Pre-release: Major.Minor.Revision-preN where N starts are 1 and increments.
+"Semver", although we don't care about API compatibility: Major.Minor.Revision. Feature releases increment Minor, Patches increment Revision. Pre-release: Major.Minor.Revision-pre.N where N starts are 1 and increments.
 
 Examples:
 
-* 0.12.0-pre1 - Pre-Release of 0.12
+* 0.12.0-pre.1 - Pre-Release of 0.12
 * 0.12.0 - First release of 0.12
 * 0.12.1 - Bugfix release of 0.12
-* 0.13 - New feature releasae
+* 0.13 - New feature release
 
 All released versions get a `release/<version>` (e.g. release/0.12.0) branch and a `<version>` (e.g. 0.12.0) tag in the repo. Branch is optional for test releases.
 
