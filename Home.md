@@ -41,3 +41,5 @@
 [Better Compression](Compression)
 
 [Desync Fix](Desyncs)
+
+[New object model](New-object-model)
