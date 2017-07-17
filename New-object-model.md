@@ -46,8 +46,8 @@ This relation is more simple - a player and an IRC user correspond when they hav
 * Object is updated, changes its internal stuff, calls the set to update its stuff.
 * Set updates its stuff, calls relation to update its stuff.
 * Relation updates its stuff. Now things are consistent.
+* Relation emit relation change signals.
+* Object set emits 'new object' signals.
 * Object emits its update signals.
-* Object set is connected to some signals, emits its own signals (and disconnects object from signals if it gets an "object removed" signal).
-* Relation set is connected to some signals. Reaches out for objects that changed relation and calls their appropriate signals.
 
 The only code that modifies objects is not connected to any signals emitted by the above system, to ensure we don't get any loops. Since the code in question only listens on the connection to read and update data, there should be no need for this.
