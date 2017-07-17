@@ -33,3 +33,21 @@ I don't think the server notifies us about everything (in particular it might fa
 ### Players and IRC users
 
 This relation is more simple - a player and an IRC user correspond when they have matching names. Therefore the only thing we need to do is check for another player / IRC user when adding / removing / updating players or IRC users.
+
+### Implementation
+
+* Player, Game and IRC User each have a corresponding class.
+* Three singular objects of classes GameSet, PlayerSet and IRCUserSet that keep track of new and removed objects, allow to look them up by their identifiers, and notify about some updates that consumers might be interested in (so they might start tracking a given object).
+* Two objects that track relations - GamePlayerRelation and PlayerIRCUserRelation. You can give them identifiers of one object and get objects they're in relation with.
+
+### Control flow
+
+* Objects have references to their sets, sets have references to their relations.
+* Object is updated, changes its internal stuff, calls the set to update its stuff.
+* Set updates its stuff, calls relation to update its stuff.
+* Relation updates its stuff. Now things are consistent.
+* Object emits its update signals.
+* Object set is connected to some signals, emits its own signals (and disconnects object from signals if it gets an "object removed" signal).
+* Relation set is connected to some signals. Reaches out for objects that changed relation and calls their appropriate signals.
+
+The only code that modifies objects is not connected to any signals emitted by the above system, to ensure we don't get any loops. Since the code in question only listens on the connection to read and update data, there should be no need for this.
