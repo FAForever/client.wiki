@@ -6,7 +6,7 @@
 
 [Windows with Conda](Windows-Dev-Environment-with-Miniconda)
 
-[Testserver Tips and Tricks](Testerver-Usage)
+[Testserver Tips and Tricks](Testserver-Usage)
 
 ### Maintenance
 
