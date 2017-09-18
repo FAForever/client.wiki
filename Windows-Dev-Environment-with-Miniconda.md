@@ -1,3 +1,5 @@
+**This is deprecated and currently does not work**
+
 Here's how to set up a dev environment for the client using Miniconda:
 
 ## Miniconda env and binary packages
