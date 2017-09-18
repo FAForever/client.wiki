@@ -2,7 +2,7 @@ Here's how to set up a dev environment for the client using Miniconda:
 
 ## Miniconda env and binary packages
 
-* Install Miniconda from http://conda.pydata.org/miniconda.html (Get the Python2.7 32-Bit version!)
+* Install Miniconda from http://conda.pydata.org/miniconda.html (Get the Python3.6 32-Bit version!)
 * Start Miniconda shell
 * Set up conda-env with pyqt and pywin32:
 
