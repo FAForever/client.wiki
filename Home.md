@@ -4,7 +4,9 @@
 
 [Linux](Linux-Dev-Env)
 
-[Windows with Conda](Windows-Dev-Environment-with-Miniconda)
+<s>[Windows with Conda](Windows-Dev-Environment-with-Miniconda) <s> (Deprecated)
+
+[Windows for Python 3.6](Windows-Dev-Py36)
 
 [Testserver Tips and Tricks](Testserver-Usage)
 
