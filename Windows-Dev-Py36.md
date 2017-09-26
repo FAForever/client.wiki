@@ -1,4 +1,6 @@
-All commands here are in a bash terminal (from MSYS-Git, but cygwin should work the same)
+All commands here are in a bash terminal (from MSYS-Git, but cygwin should work the same).
+
+This installs Python 3.6 and creates a [Virtual Environment](https://docs.python.org/3/tutorial/venv.html) to install all dependencies into.
 
 * Install Python 3.6
 * Create virtualenv: `python -m venv <path>` (You may need to use the full path to python if you did not install it into your path)
@@ -11,4 +13,4 @@ All commands here are in a bash terminal (from MSYS-Git, but cygwin should work 
 
 That's all! `python src` and `python runtests.py` should now work.
 
-You will have to make sure the pywin32 libs are in path every time.
+You will have to activate the venv and make sure the pywin32 libs are in path every time you launch a new terminal.
