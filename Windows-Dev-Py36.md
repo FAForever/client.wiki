@@ -23,3 +23,18 @@ This creates a [Virtual Environment](https://docs.python.org/3/tutorial/venv.htm
 That's all! `python src` and `python runtests.py` should now work, provided your working directory is a checkout of the client repository.
 
 You will have to activate the venv and make sure the pywin32 libs are in path every time you launch a new terminal.
+
+## Common issues & their solutions : 
+### Error "failed to get uid" : 
+It is most likely due because you don't have faf-uid.exe in the "lib" folder of the git repo you cloned.
+You can copy and paste the faf-uid.exe you have in the client you use to play
+
+### Error with pywin :
+If the wheel doesn't work, you can download and install an executable instead, for example there:
+https://sourceforge.net/projects/pywin32/files/pywin32/Build%20221/
+Download and install pywin32-221.win32-py3.6 or pywin32-221.win-amd64-py3.6 (don't remember which one, try both I guess)
+
+### Client asking for an update :
+You can remove this message by having a "RELEASE-VERSION" file in the "res" folder, which has this content :
+0.16.1-rc.1+2374
+(or the last version it is, you can also grab this RELEASE-VERSION for the client you use to play)
