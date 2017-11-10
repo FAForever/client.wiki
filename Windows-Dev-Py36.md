@@ -56,13 +56,13 @@ You can remove this message by having a "RELEASE-VERSION" file in the "res" fold
 (or the last version it is, you can also grab this RELEASE-VERSION for the client you use to play)
 
 ### Error with `python --version` and `pip--version` (no command found for example)
-Verify in your variable environment system called PATH that you have in the list : 
-for pip (it must be the first in the list, top of the list):
-C:\Python36\Scripts\
-for python (it must be second in the list, 2nd top of the list): 
-C:\Python36\
-The folder Python36 is where you installed python36 (the location of python.exe, you have to point where this exe is, for example "C:\Python36\" )
-The folder Python36 is where you have pip(the location of pip.exe, you have to point where this exe is, for example "C:\Python36\Scripts\")
+Verify in your variable environment system called PATH that you have in the list :     
+for pip (it must be the first in the list, top of the list):    
+C:\Python36\Scripts\    
+for python (it must be second in the list, 2nd top of the list):     
+C:\Python36\    
+The folder Python36 is where you installed python36 (the location of python.exe, you have to point where this exe is, for example "C:\Python36\" )    
+The folder Python36 is where you have pip(the location of pip.exe, you have to point where this exe is, for example "C:\Python36\Scripts\")    
 
 ### Error with PyQt5 pip installation,  error 13. Permission denied
-Execute the cmd as admin
+Execute the cmd as admin    
