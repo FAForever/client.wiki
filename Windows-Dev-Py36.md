@@ -1,5 +1,6 @@
 All commands here are in a bash terminal (from MSYS-Git, but cygwin should work the same).
 
+# Windows dev with a Virtual Environment : 
 This creates a [Virtual Environment](https://docs.python.org/3/tutorial/venv.html) to install all dependencies into, keeping your environment self-contained and clean.
 
 * Install [Python 3.6](https://www.python.org/downloads/windows/)
@@ -24,8 +25,22 @@ That's all! `python src` and `python runtests.py` should now work, provided your
 
 You will have to activate the venv and make sure the pywin32 libs are in path every time you launch a new terminal.
 
+# Windows dev without a Virtual Environment : 
+If you have trouble having a virtual environment, it is not necessary to run the client, you can do these steps instead :    
+* Install [Python 3.6](https://www.python.org/downloads/windows/)   
+* Clone the client repo   
+* `cd` into the client repo   
+* `pip install pyqt5`   
+* `pip install https://github.com/FAForever/python-wheels/releases/download/2.0.0/pywin32-221-cp36-cp36m-win32.whl`   
+* `pip install pytest`   
+* `pip install -r requirements.txt`   
+Then you can start the client by doing :       
+`python src`  
+You can also try the tests by doing :   
+`python runtests.py`  
+
 ## Common issues & their solutions : 
-### Error "failed to get uid" : 
+### Error "failed to get uid" :   
 It is most likely due because you don't have faf-uid.exe in the "lib" folder of the git repo you cloned.
 You can copy and paste the faf-uid.exe you have in the client you use to play
 
@@ -34,7 +49,7 @@ If the wheel doesn't work, you can download and install an executable instead, f
 https://sourceforge.net/projects/pywin32/files/pywin32/Build%20221/
 Download and install pywin32-221.win32-py3.6 or pywin32-221.win-amd64-py3.6 (don't remember which one, try both I guess)
 
-### Client asking for an update :
+### Client error for release-version :
 You can remove this message by having a "RELEASE-VERSION" file in the "res" folder, which has this content :
 0.16.1-rc.1+2374
 (or the last version it is, you can also grab this RELEASE-VERSION for the client you use to play)
