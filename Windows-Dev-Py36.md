@@ -53,7 +53,7 @@ Download and install pywin32-221.win32-py3.6 or pywin32-221.win-amd64-py3.6 (don
 ### Client error for release-version
 You can remove this message by having a "RELEASE-VERSION" file in the "res" folder, which has this content :
 0.16.1-rc.1+2374
-(or the last version it is, you can also grab this RELEASE-VERSION for the client you use to play)
+(or the last version it is, you can also grab this RELEASE-VERSION from the client you use to play)
 
 ### Error with `python --version` and `pip--version` (no command found for example)
 Verify in your variable environment system called PATH that you have in the list :     
