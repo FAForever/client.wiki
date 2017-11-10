@@ -14,7 +14,7 @@ This creates a [Virtual Environment](https://docs.python.org/3/tutorial/venv.htm
    * bash: `source <venvpath>/Scripts/activate`
    * cmd: `<venvpath>/Script/activate.bat`
 * `pip install pyqt5`
-* `pip install https://github.com/FAForever/python-wheels/releases/download/2.0.0/pywin32-221-cp36-cp36m-win32.whl`
+* `pip install https://github.com/FAForever/python-wheels/releases/download/2.0.0/pywin32-221-cp36-cp36m-win32.whl` (if error at this step check common issues & their solution part)     
 * `pip install pytest`
 * `pip install -r requirements.txt`
 * Add pywin32 libs to path
@@ -32,7 +32,7 @@ If you have trouble having a virtual environment, it is not necessary to run the
 * Clone the client repo   
 * `cd` into the client repo   
 * `pip install pyqt5`   
-* `pip install https://github.com/FAForever/python-wheels/releases/download/2.0.0/pywin32-221-cp36-cp36m-win32.whl`   
+* `pip install https://github.com/FAForever/python-wheels/releases/download/2.0.0/pywin32-221-cp36-cp36m-win32.whl`(if error at this step check common issues & their solution part)        
 * `pip install pytest`   
 * `pip install -r requirements.txt`   
 Then you can start the client by doing :       
