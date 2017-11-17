@@ -10,6 +10,10 @@
 
 [Testserver Tips and Tricks](Testserver-Usage)
 
+### Contributing
+
+[Enough-git-to-be-dangerous](Learning enough git to be dangerous)
+
 ### Maintenance
 
 [Milestones](Milestones)
