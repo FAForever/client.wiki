@@ -12,7 +12,7 @@
 
 ### Contributing
 
-[Enough-git-to-be-dangerous](Learning enough git to be dangerous)
+[Learning enough git to be dangerous](Enough-git-to-be-dangerous)
 
 ### Maintenance
 
