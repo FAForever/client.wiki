@@ -61,7 +61,7 @@ If the upstream repository gets new commits while you were working on your chang
 
 To fix that, you have to rebase. The easiest way to do that is to do a pull with rebase:
 
-```git pull --rebase upstream develop``
+```git pull --rebase upstream develop```
 
 This pulls from the upstream(!) repo and rebases all your changes onto it. The rebase means all your commits will change, so you will then have to do a force push:
 
