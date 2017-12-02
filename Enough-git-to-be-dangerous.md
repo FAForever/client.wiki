@@ -81,18 +81,18 @@ git clone https://github.com/randomdude
 -Add the repository you want to fork from  (f1 will be the name of the remote):
 git remote add f1 https://github.com/duk3luk3/client
 You can verify it by doing it : git remote -v
-f1      https://github.com/duk3luk3/client (fetch)
+```f1      https://github.com/duk3luk3/client (fetch)
 f1      https://github.com/duk3luk3/client (push)
 origin  https://github.com/randomdude/client (fetch)
-origin  https://github.com/randomdude/client (push)
+origin  https://github.com/randomdude/client (push)```
 
 -Get the branch called 'add-faf-api-support' from the remote f1 :
-git fetch f1 add-faf-api-support
+```git fetch f1 add-faf-api-support```
 
 -Make a branch 'viewaliases-api' which is tracking the branch 'add-faf-api-support' of remote 'f1' :
-git checkout -b 'viewaliases-api' f1/add-faf-api-support
+```git checkout -b 'viewaliases-api' f1/add-faf-api-support```
 
 -Add your changes to the files then :
-git add .
+```git add .
 git commit -m "whatever commit message you want"
-git push origin
+git push origin```
