@@ -1,4 +1,4 @@
-This page mainly describes changes to `FA Lobby.ini` (`C:\Users\<User>\AppData\Roaming\ForgedAllianceForever\FA Lobby.ini` on Windows) for testing/debugging purposes.
+This page mainly describes changes to `FA Lobby.ini` (`%APPDATA%\ForgedAllianceForever\FA Lobby.ini` on Windows) for testing/debugging purposes.
 
 ## Setting up for test server
 
