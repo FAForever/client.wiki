@@ -1,5 +1,6 @@
 This describes the new chat architecture. Note that some parts of classes or
 less relevant outside classes were omitted in each section, for readability.
+The code for the chat refactor can be found [here](https://github.com/Wesmania/client/tree/chat-rewrite).
 
 ## Model
 
