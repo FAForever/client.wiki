@@ -49,3 +49,5 @@
 [Desync Fix](Desyncs)
 
 [New object model](New-object-model)
+
+[New chat architecture](New-chat-architecture)
