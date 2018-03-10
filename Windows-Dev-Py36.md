@@ -13,6 +13,7 @@ This creates a [Virtual Environment](https://docs.python.org/3/tutorial/venv.htm
    * how to do that depends on whether you are using cmd or bash
    * bash: `source <venvpath>/Scripts/activate`
    * cmd: `<venvpath>/Script/activate.bat`
+* `python -m ensurepip`
 * `pip install pyqt5`
 * `pip install https://github.com/FAForever/python-wheels/releases/download/2.0.0/pywin32-221-cp36-cp36m-win32.whl` (if error at this step check common issues & their solution part)     
 * `pip install pytest`
@@ -20,6 +21,8 @@ This creates a [Virtual Environment](https://docs.python.org/3/tutorial/venv.htm
 * Add pywin32 libs to path
   * bash: `export PATH=<venvpath>/Lib/site-packages/pywin32_system32:$PATH`
   * cmd: ??
+	* Add the Path manually opening the Control Panel -> System and Security -> System -> Advanced System Settings -> Environment Variables... and add a new Path for the pywin32 libs to path eg `C:\Lib\site-packages\pywin32_system32\`
+	* You have to open a new console window in after adding the Path manually
 
 That's all! `python src` and `python runtests.py` should now work, provided your working directory is a checkout of the client repository.
 
