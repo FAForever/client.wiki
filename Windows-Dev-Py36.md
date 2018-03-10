@@ -22,7 +22,7 @@ This creates a [Virtual Environment](https://docs.python.org/3/tutorial/venv.htm
   * bash: `export PATH=<venvpath>/Lib/site-packages/pywin32_system32:$PATH`
   * cmd: ??
 	* Add the Path manually opening the Control Panel -> System and Security -> System -> Advanced System Settings -> Environment Variables... and add a new Path for the pywin32 libs to path eg `C:\Lib\site-packages\pywin32_system32\`
-	* You have to open a new console window in after adding the Path manually
+	* You have to open a new console window after adding the Path manually
 
 That's all! `python src` and `python runtests.py` should now work, provided your working directory is a checkout of the client repository.
 
