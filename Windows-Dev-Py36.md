@@ -15,7 +15,7 @@ This creates a [Virtual Environment](https://docs.python.org/3/tutorial/venv.htm
    * cmd: `<venvpath>/Script/activate.bat`
 * `pip install pyqt5`
   * Should you receive an error about pip not being installed then make sure that your Python install directory is added to the Environment Variable `Path` and then run `python -m ensurepip`
-* `pip install https://github.com/FAForever/python-wheels/releases/download/2.0.0/pywin32-221-cp36-cp36m-win32.whl` (if error at this step check common issues & their solution part)     
+* `pip install pywin32     
 * `pip install pytest`
 * `pip install -r requirements.txt`
 * Add pywin32 libs to path
