@@ -69,3 +69,9 @@ The folder Python36 is where you have pip(the location of pip.exe, you have to p
 
 ### Error with PyQt5 pip installation,  error 13. Permission denied
 Execute the cmd as admin    
+
+### Error with installing cx_Freeze and pywin32
+Use Python3.6 instead of 3.7
+
+### Python doesnt recognize PyQt5 being installed even though it is
+use PyQt5.9 instead of a higher version
