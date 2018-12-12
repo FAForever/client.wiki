@@ -13,10 +13,8 @@ This creates a [Virtual Environment](https://docs.python.org/3/tutorial/venv.htm
    * how to do that depends on whether you are using cmd or bash
    * bash: `source <venvpath>/Scripts/activate`
    * cmd: `<venvpath>/Script/activate.bat`
-* `pip install pyqt5`
-  * Should you receive an error about pip not being installed then make sure that your Python install directory is added to the Environment Variable `Path` and then run `python -m ensurepip`
+* Should you receive an error about pip not being installed then make sure that your Python install directory is added to the Environment Variable `Path` and then run `python -m ensurepip`
 * `pip install pywin32`
-* `pip install pytest`
 * `pip install -r requirements.txt`
 * Add pywin32 libs to path
   * bash: `export PATH=<venvpath>/Lib/site-packages/pywin32_system32:$PATH`
