@@ -44,12 +44,15 @@ You can also try the tests by doing :
 ## Common issues & their solutions 
 ### Error "failed to get uid"  
 It is most likely due because you don't have faf-uid.exe in the "lib" folder of the git repo you cloned.
-You can copy and paste the faf-uid.exe you have in the client you use to play
+You can copy and paste the faf-uid.exe you have in the client you use to play. (This will be in a directory like 'C:\Program Files (x86)\Forged Alliance Forever\lib'.)
 
 ### Error with pywin
 If the wheel doesn't work, you can download and install an executable instead, for example there:
 https://sourceforge.net/projects/pywin32/files/pywin32/Build%20221/
 Download and install pywin32-221.win32-py3.6 or pywin32-221.win-amd64-py3.6 (don't remember which one, try both I guess)
+
+### Pywin wheel 'not supported on this platform'
+If you get something like 'pywin32-221-cp36-cp36m-win32.whl is not a supported wheel on this platform' when installing the pywin32 wheel, check that you are installing into a 32 bit python environment. You should normally see some text that shows whether you are in a 32 or 64 bit environment in the header that comes up when you start the python interpreter. 
 
 ### Client error for release-version
 You can remove this message by having a "RELEASE-VERSION" file in the "res" folder, which has this content :
@@ -72,4 +75,10 @@ Execute the cmd as admin
 Use Python3.6 instead of 3.7
 
 ### Python doesnt recognize PyQt5 being installed even though it is
-use PyQt5.9 instead of a higher version
+use PyQt5.9 instead of a higher version (e.g. 'pip install pyqt5==5.9')
+
+### 'ImportError: DLL load failed' error on import of win32api
+Following (from: https://github.com/michaelgundlach/pyspeech/issues/23) helped me solve this problem:
+"After you installed the pywin32 libs, there is a directory "Lib/site-packages/pywin32_system32", which including three dll libs, copy them to the "/Lib/site-packages/win32" directory, which including the win32api.pyd or win32api.pyc.
+There will be no ImportError Exception any more"
+(For info, in my case, there were just two dlls to copy.)
